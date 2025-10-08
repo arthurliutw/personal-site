@@ -1,0 +1,16 @@
+title: Arthur Liu
+email: arthurliutw@gmail.com
+description: Computer Science + Astronomy undergraduate at University of Illinois Urbana–Champaign
+github_username:  arthurliutw
+linkedin_username: arthur-liu-0344a1369
+instagram_username: arthurliutw6
+repository: arthurliutw/personal-site
+
+theme: minima
+plugins:
+  - jekyll-feed
+
+social_links:
+  github: https://www.github.com/arthurliutw
+  linkedin: https://www.linkedin.com/in/arthur-liu-0344a1369/
+  instagram: https://www.instagram.com/arthurliutw6/
