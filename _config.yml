@@ -11,7 +11,9 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-social_links:
-  github: https://www.github.com/arthurliutw
-  linkedin: https://www.linkedin.com/in/arthur-liu-0344a1369/
-  instagram: https://www.instagram.com/arthurliutw6/
+header_pages:
+  - index.md
+  - interests.md
+  - projects.md
+  - relevant_coursework.md
+  - resume.md
